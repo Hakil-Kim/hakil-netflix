@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone - Now Playing</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header id="header">
+        <div class="header__logo">NETFLIX</div>
+        <nav class="header__nav">
+            <ul>
+                <li>홈</li>
+                <li>TV 프로그램</li>
+                <li>영화</li>
+                <li>NEW & 인기 콘텐츠</li>
+                <li>내가 찜한 콘텐츠</li>
+            </ul>
+        </nav>
+        <div class="header__icons">
+            <span class="icon">🔍</span>
+            <span class="icon">🔔</span>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div id="hero-background" class="hero__background"></div>
+            <div class="hero__content">
+                <h1 id="hero-title" class="hero__title">로딩 중...</h1>
+                <p id="hero-overview" class="hero__overview"></p>
+                <div class="hero__buttons">
+                    <button id="hero-info-btn" class="btn btn--info">ⓘ 상세 정보</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="movies-section">
+            <h2 class="section__title">현재 절찬 상영 중</h2>
+            <div id="movie-grid" class="movie-grid">
+                <!-- JavaScript를 통해 영화 카드가 여기에 추가됩니다 -->
+            </div>
+            <div id="pagination" class="pagination">
+                <!-- Pagination buttons will be added here -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Netflix Clone Project. Built with TMDB API.</p>
+    </footer>
+
+    <div id="movie-modal" class="modal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button id="modal-close" class="modal__close">&times;</button>
+            <div id="modal-backdrop" class="modal__backdrop"></div>
+            <div class="modal__details">
+                <h2 id="modal-title" class="modal__title"></h2>
+                <div class="modal__meta">
+                    <span id="modal-date"></span>
+                    <span id="modal-runtime"></span>
+                    <span id="modal-rating"></span>
+                </div>
+                <p id="modal-tagline" class="modal__tagline"></p>
+                <p id="modal-overview" class="modal__overview"></p>
+                <div id="modal-genres" class="modal__genres"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
